@@ -13,7 +13,7 @@ is not silently promoted to independently verified timing.
 
 SungAlign is a standalone extraction from the previously published StemWise PC alignment code (source commit `0ccf683c9cb60b6d1416b8382db28d5e211aade7`, verified standalone revision `f64c9542ebe4f4126099779cf011b2ef10907015`). It retains the original implementation attribution and MIT/Unicode notices; this dedicated repository has no full application snapshot, model weights, recordings, acquired media or lyric corpus.
 
-**Measured:** 13 source and installed-wheel tests passed on Linux, including Arabic normalization, repeated performed words, strict contract validation and uncertain endpoint abstention; four synthetic scoring tests passed. These are implementation checks, not a claim of real-song accuracy.
+**Measured:** 14 source and installed-wheel tests passed locally on Linux, including Arabic normalization, repeated performed words, strict contract validation and uncertain endpoint abstention; four synthetic scoring tests passed. These are implementation checks, not a claim of real-song accuracy.
 
 ## Related libraries
 
@@ -33,6 +33,23 @@ python bench/score_alignment.py --self-test
 
 The core uses NumPy. The engine queries Linux available memory (including the
 cgroup limit when present), so Linux is the supported host in this release.
+
+### See repeated-word identity and abstention in action
+
+After installing from this checkout, run:
+
+```sh
+python examples/two_refrains.py
+```
+
+This demo uses two constructed Arabic-script words in a phrase performed
+twice, with synthetic CTC emission rows. The canonical word IDs are shared
+across refrains; each performed word has a different occurrence ID and its
+own estimated interval. Two additional calls deliberately omit emissions
+or supply too few frames: both return `unresolved` and no word intervals.
+This checks repeat identity and input completeness, not whether real audio
+contains the expected words. There is no recording, model inference, or
+accuracy claim.
 
 ### Align ordered tokens
 

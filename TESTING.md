@@ -27,3 +27,17 @@ the installed package and its `stemwise-align` console entry point.
 The normal install command resolves NumPy from the package index; for an
 offline repeat, supply the already downloaded NumPy and setuptools wheels
 rather than enabling internet access during model evaluation.
+
+## Repeated-phrase demo and wheel isolation
+
+The new demo and its subprocess regression were verified locally on Linux
+with Python 3.12.16 and NumPy 2.3.5. Fourteen unit tests passed both from
+source and from the installed wheel, including the demo's exact repeated
+authority IDs, four distinct occurrence IDs, distinct time intervals, and
+empty unresolved results for missing or insufficient emissions. The existing
+four-case scoring self-test also passed. Both console aliases and the demo
+ran from a temporary directory outside the checkout, with no source path
+injection. The offline local venv used the already installed NumPy; the CI
+matrix builds and installs the wheel with dependencies on Python 3.10 and
+3.12 independently. Python 3.10 was not available locally; both hosted jobs
+remain unverified until GitHub Actions runs them.
