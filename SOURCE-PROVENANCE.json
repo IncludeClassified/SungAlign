@@ -1,0 +1,127 @@
+{
+  "upstream": "https://github.com/IncludeClassified/StemWise-Source",
+  "commit": "0ccf683c9cb60b6d1416b8382db28d5e211aade7",
+  "privateOriginPaths": [],
+  "files": [
+    {
+      "path": "src/stemwise_engine/lyrics_tokenization.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/lyrics_tokenization.py",
+      "upstreamSha256": "0fe8294fb2bc3a83674dfbbad8cae14f0e48f42b5fd980827425ed1c98a2fa8b",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/lyrics_unicode.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/lyrics_unicode.py",
+      "upstreamSha256": "7618e19773cfa6819af2aad1c748d26723195e1f3fdc5686964fee090d1a35e8",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/lyrics_normalize.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/lyrics_normalize.py",
+      "upstreamSha256": "56d6b65d56819d369325c916c3eb25d4b37a32f543a2efc08d0b9cff71e8dcdb",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/lyric_comparison.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/lyric_comparison.py",
+      "upstreamSha256": "4b148961af958be28c1210cffa6a5e42d6f5f58c82451d99908da72aa3292642",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/ctc_numerics.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/ctc_numerics.py",
+      "upstreamSha256": "85286b13b253568443f6648f985950aa363ddc669e010975de94f3ee1fb4e0ed",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/vocal_release_transition.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/vocal_release_transition.py",
+      "upstreamSha256": "97fee543edf23761a9ad344b832ba6fb09f934491bef17b8eea1f451f31c4852",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/contract.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/contract.py",
+      "upstreamSha256": "f5bcf7aa3aa820128a9cb46db627ab79cf4903124c35fdada702d82e36cc4aad",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/song_enrichment_v2.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/song_enrichment_v2.py",
+      "upstreamSha256": "095cea6db12fcbc79009b6349b3d60024a4d0eca9ebe0f41376b7325af14e2ea",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/enrichment_constants.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/enrichment_constants.py",
+      "upstreamSha256": "61066896c601c2e35df9332267b81d8c3056df497022c97102b4f5b7b50b4f6f",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/ipa_validation.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/ipa_validation.py",
+      "upstreamSha256": "2e6ee385fe71f6e91f008722d41b39b265a8329c63d490141daceba30eb0c619",
+      "mode": "verbatim"
+    },
+    {
+      "path": "src/stemwise_engine/common.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/common.py",
+      "upstreamSha256": "f26d2ffdee1139e142185164b35b19c1a01e74d9259b28f91e61530f3fdf1387",
+      "mode": "selected original functions and classes"
+    },
+    {
+      "path": "src/stemwise_engine/analysis_resources.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/analysis_resources.py",
+      "upstreamSha256": "7497c951e3674d2b29ba62f0802b7a6524a089f810fdaa6b08e3898a506a61a6",
+      "mode": "selected original functions and classes"
+    },
+    {
+      "path": "src/stemwise_engine/acoustic_inputs.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/acoustic_inputs.py",
+      "upstreamSha256": "89db9c510be992b6b252d8fa824bf5ca03eafdc3ffddfb144ebaef36c3fe9202",
+      "mode": "selected original functions and classes"
+    },
+    {
+      "path": "src/stemwise_engine/lyrics_alignment.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/lyrics_alignment.py",
+      "upstreamSha256": "c4b1f4795ef4456ca346a7c8a2bfc50e7d8882f09d00d0b263a5eedb5be0de3e",
+      "mode": "selected original functions and classes"
+    },
+    {
+      "path": "src/stemwise_engine/alignment_phases.py",
+      "upstreamPath": "PC side/stemwise-playlist-builder/src/alignment_phases.py",
+      "upstreamSha256": "eb48e109cfd02bb2280a57ff9fd48d548214655bd3d805ae81c21292330b06ff",
+      "mode": "selected original functions and classes"
+    },
+    {
+      "path": "contracts/song-enrichment-v2.schema.json",
+      "upstreamPath": "StemWise/contracts/enrichment/song-enrichment-v2.schema.json",
+      "upstreamSha256": "c93f490478a7d897b63a2fa2ae6ab8c8fd663b037cdfbd9ad2966514f5469da3",
+      "mode": "verbatim"
+    },
+    {
+      "path": "contracts/lyrics-unicode-18.json",
+      "upstreamPath": "StemWise/contracts/enrichment/lyrics-unicode-18.json",
+      "upstreamSha256": "73478bab9d92f36648566e1922af96ffba41a6a07b80a95e2ba52fedd058f801",
+      "mode": "verbatim"
+    },
+    {
+      "path": "tests/test_ipa_validation.py",
+      "upstreamPath": "Test suite/pc/unit/test_ipa_validation.py",
+      "upstreamSha256": "2f9472f5b5265b9e166175e16fc0666fe03ce7f56576355d42959fb422dc9a6c",
+      "mode": "verbatim"
+    },
+    {
+      "path": "bench/score_alignment.py",
+      "upstreamPath": "public-bench/score_alignment.py",
+      "upstreamSha256": "fdb06f149bbefe01a3de7717cd00074e9d2d98bd2bdd14876fbdad52946a37cc",
+      "mode": "verbatim"
+    },
+    {
+      "path": "bench/synthetic-fixtures.json",
+      "upstreamPath": "public-bench/synthetic-fixtures.json",
+      "upstreamSha256": "d1e9c7ddecc4ca0db49de0b9d54b7a8bbc99640d1a45c3f633b311798fd64321",
+      "mode": "verbatim"
+    }
+  ]
+}

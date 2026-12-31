@@ -1,0 +1,5 @@
+include README.md PROVENANCE.md TESTING.md SOURCE-PROVENANCE.json LICENSE
+recursive-include licenses *.txt
+recursive-include contracts *.json
+recursive-include tests *.py
+recursive-include bench *.py *.json

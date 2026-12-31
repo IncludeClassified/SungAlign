@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=78.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sungalign"
+version = "0.1.0"
+description = "Model-independent multilingual singing alignment and timing evidence toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "licenses/UNICODE.txt"]
+dependencies = ["numpy>=1.24,<3"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: POSIX :: Linux"]
+
+[project.urls]
+Repository = "https://github.com/IncludeClassified/SungAlign"
+Issues = "https://github.com/IncludeClassified/SungAlign/issues"
+
+[project.scripts]
+sungalign = "stemwise_engine.cli:main"
+stemwise-align = "stemwise_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/stemwise-alignment/contracts" = ["contracts/*.json"]
